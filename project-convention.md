@@ -1,5 +1,5 @@
 # Git Workflow Pattern
-EV uses the ["Gitflow" workflow pattern](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+Use the ["Gitflow" workflow pattern](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - locally, always create a new feature branch for a new unit of development work
 - "develop" is the default branch. Your feature branch will be merged here ONLY AFTER peer review and acceptance of your pull request.
 - "master" is only touched when new release candidates are created from the develop branch
